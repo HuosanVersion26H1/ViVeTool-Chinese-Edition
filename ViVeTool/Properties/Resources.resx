@@ -1,0 +1,482 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BootStatInitFailed" xml:space="preserve">
+    <value>初始化启动状态数据文件（{0}）时发生错误
+自定义启动时间覆盖设置将被保存，但在数据文件存在之前不会加载</value>
+  </data>
+  <data name="BootStoreRebootTip" xml:space="preserve">
+    <value>启动存储更改需要重启才能完全生效，如果某项配置似乎缺失，请执行重启。</value>
+  </data>
+  <data name="Branding" xml:space="preserve">
+    <value>ViVeTool v0.3.4 - Windows 系统功能配置工具 --由 问都系（Windows）二班火伞 提供汉化</value>
+  </data>
+  <data name="ChangestampDisplay" xml:space="preserve">
+    <value>Changestamp: {0}</value>
+  </data>
+  <data name="CheckingAppUpdates" xml:space="preserve">
+    <value>检查程序更新中...</value>
+  </data>
+  <data name="CheckingDictUpdates" xml:space="preserve">
+    <value>检查功能字典(ID)更新中...</value>
+  </data>
+  <data name="CommandMigrationNote" xml:space="preserve">
+    <value>“{0}”命令已移至“{1}”，这是语法改进工作的一部分
+现在参数与位置无关且带有清晰的标签，不再使用含义模糊的数字串。
+可使用 /? 查看有关用法的更多信息。</value>
+  </data>
+  <data name="DictUpdateCanceled" xml:space="preserve">
+    <value>取消字典更新</value>
+  </data>
+  <data name="DictUpdateConsent" xml:space="preserve">
+    <value>确定要对此软件进行更新吗？</value>
+  </data>
+  <data name="DictUpdateFinished" xml:space="preserve">
+    <value>字典更新完成</value>
+  </data>
+  <data name="ExportSuccess" xml:space="preserve">
+    <value>已将{0}种运行时类型以及{1}种启动类型的功能配置导出至{2}</value>
+  </data>
+  <data name="FeatureDisplay_HasSubscriptions" xml:space="preserve">
+    <value>HasSubscriptions: {0}</value>
+  </data>
+  <data name="FeatureDisplay_Payload" xml:space="preserve">
+    <value>Payload         : 0x{0:x}</value>
+  </data>
+  <data name="FeatureDisplay_PayloadKind" xml:space="preserve">
+    <value>PayloadKind     : {0} ({1})</value>
+  </data>
+  <data name="FeatureDisplay_Priority" xml:space="preserve">
+    <value>Priority        : {0}</value>
+  </data>
+  <data name="FeatureDisplay_State" xml:space="preserve">
+    <value>State           : {0} ({1})</value>
+  </data>
+  <data name="FeatureDisplay_Type" xml:space="preserve">
+    <value>Type            : {0} ({1})</value>
+  </data>
+  <data name="FeatureDisplay_Variant" xml:space="preserve">
+    <value>Variant         : {0}</value>
+  </data>
+  <data name="FeatureType_Experiment" xml:space="preserve">
+    <value>实验性</value>
+  </data>
+  <data name="FeatureType_Override" xml:space="preserve">
+    <value>覆盖</value>
+  </data>
+  <data name="FixLKGNotNeeded" xml:space="preserve">
+    <value>未发现“最后已知正常状态”回滚系统数据损坏问题</value>
+  </data>
+  <data name="FixLKGPerformed" xml:space="preserve">
+    <value>“最后已知正常状态”的回滚系统数据已成功修复</value>
+  </data>
+  <data name="FixPriorityNotNeeded" xml:space="preserve">
+    <value>此存储中的任何配置都不需要移动</value>
+  </data>
+  <data name="FixPriorityProcessing" xml:space="preserve">
+    <value>正在将类型为 {0} 的覆盖配置从服务优先级调整为用户优先级……</value>
+  </data>
+  <data name="FullResetCanceled" xml:space="preserve">
+    <value>完全重置被取消</value>
+  </data>
+  <data name="FullResetPrompt" xml:space="preserve">
+    <value>你确定要启动完全重置操作吗？</value>
+  </data>
+  <data name="Help_Commands" xml:space="preserve">
+    <value>可用命令：
+/query 列出现有的功能配置
+/enable 启用一个功能
+/disable 禁用一个功能
+/reset 移除特定功能的自定义配置
+/fullreset 移除所有自定义功能配置
+/changestamp 打印功能存储变更计数器（changestamp）*
+/querysubs 列出现有的功能使用订阅*
+/addsub 添加功能使用订阅
+/delsub 移除功能使用订阅
+/notifyusage 触发功能使用通知
+/export 导出自定义功能配置
+/import 导入自定义功能配置
+/lkgstatus 打印当前“最后已知良好”回滚系统状态
+/fixlkg 修复“最后已知良好”回滚系统损坏
+/fixpriority 将覆盖类型配置从服务优先级调整至用户优先级*
+/appupdate 检查 ViVeTool Chinese 的新版本*
+/dictupdate 检查功能名称字典的新版本*
+
+可以通过使用 /? 来查看更多关于这些命令的详细信息
+*不适用于标有星号的命令
+(温馨提示:需要用英文的问号哦~)</value>
+  </data>
+  <data name="Help_Export" xml:space="preserve">
+    <value>语法：
+/export /filename:&lt;新文件路径&gt; [/store:&lt;both | runtime | boot&gt;]
+
+将所有当前加载的功能配置导出到文件中。默认情况下会导出两种存储方式。
+
+示例：
+/export /filename:features.bin</value>
+  </data>
+  <data name="Help_FixLKG" xml:space="preserve">
+    <value>语法：
+/fixlkg
+
+尝试修复损坏的“最后好的”回滚系统数据。由于编程失误，Windows系统组件有时会使此数据失效</value>
+  </data>
+  <data name="Help_FullReset" xml:space="preserve">
+    <value>语法：
+/fullreset [/store:&lt;both | runtime | boot&gt;]
+[/priority:{{&lt;safeguard | service | dynamic | user | userpolicy | test&gt; | &lt;2-14&gt;}}]
+
+此命令会移除所有自定义功能配置覆盖项，实际上会将功能存储内容恢复到全新安装状态。默认会同时重置两个存储。如果指定了优先级，则仅重置该优先级的特性。请谨慎使用。
+
+{0}</value>
+  </data>
+  <data name="Help_Import" xml:space="preserve">
+    <value>语法：
+/import /filename:&lt;文件路径&gt; [/store:&lt;both | runtime | boot&gt;] [/replace]
+
+将文件中存储的所有功能配置导入到您的系统中。默认情况下，两个存储方式都会被导入。
+
+指定/replace将在导入数据之前进行完全重置。
+
+{0}
+
+示例：
+/import /filename:features.bin
+/import /filename:features.bin /store:boot /replace</value>
+  </data>
+  <data name="Help_LKGStatus" xml:space="preserve">
+    <value>语法：
+/lkgstatus
+
+查询“最后已知的良好”(LKG) 回滚系统状态。LKG 快照是已知不会导致严重系统故障的功能配置快照。
+
+状态描述：
+- BootPending 自启动以来功能配置已发生变化，需要重启以确认这些变更不会导致启动时的故障
+
+- LKGPending 系统在功能配置更改后成功启动，当前状态将很快成为新的 LKG 快照
+
+- RollbackPending 最近发现功能配置更改导致问题，当前状态将很快被 LKG 快照取代
+
+- Committed 自启动以来没有进行任何功能配置更改，LKG 快照与当前配置一致</value>
+  </data>
+  <data name="Help_NotifyUsage" xml:space="preserve">
+    <value>语法：
+/notifyusage {/id:&lt;用逗号分隔的特征ID&gt; | /name:&lt;用逗号分隔的特征名称&gt;}
+/reportingkind:&lt;0-65535&gt; /reportingoptions:&lt;0-65535&gt;
+
+发送特征使用通知。如果找到符合Kind和Options条件的订阅，与其关联的Target WNF状态ID将收到使用信息。
+
+可以使用特征ID和名称来指定特征，允许混合使用。
+
+示例：
+/notifyusage /id:12345678 /reportingkind:4 /reportingoptions:1</value>
+  </data>
+  <data name="Help_Query" xml:space="preserve">
+    <value>语法：
+/query [/store:&lt;runtime | boot&gt;] [/id:&lt;用逗号分隔的特征ID&gt;]
+[/name:&lt;用逗号分隔的特征名称&gt;]
+[/priority:{&lt;imagedefault | ekb | safeguard | imagedefaulteditionoverride |
+service | dynamic | user | security | userpolicy | test | imageoverride&gt; | &lt;0-15&gt;}]
+
+如果未指定存储，则默认查询 Runtime 存储。
+您可以指定特征ID或名称来过滤查询结果，在这种情况下仅显示优先级最高的覆盖项。
+如果指定了优先级，则仅显示该特定优先级的特征。
+
+Boot 存储查询反映系统启动时的状态，如果您自那时起进行了任何更改，则需要重启才能使其出现在输出中。这是预期的行为，因为它反映了Windows API在查询特定特征存储时看到的内容。
+
+示例：
+/query
+/query /store:boot /id:12345678
+/query /store:runtime /name:TIFE,STTest</value>
+  </data>
+  <data name="Help_Reset" xml:space="preserve">
+    <value>语法：
+/reset {{/id:&lt;用逗号分隔的功能ID&gt; | /name:&lt;用逗号分隔的功能名称&gt;}}
+[/priority:{{&lt;safeguard | service | dynamic | user | userpolicy | test&gt; | &lt;2-14&gt;}}]
+[/store:&lt;both | runtime | boot&gt;]
+
+可以使用功能ID和名称来指定功能，也可以混合使用。
+
+默认情况下，您选择的功能的配置覆盖将被从所有优先级和两个存储中删除。指定优先级将限制重置的范围。
+
+{0}
+
+示例：
+/reset /id:12345678
+/reset /name:TIFE,STTest
+/reset /name:SmartClipboardUX /id:33000420 /priority:user</value>
+  </data>
+  <data name="Help_Set" xml:space="preserve">
+    <value>语法：
+{0} {{/id:&lt;逗号分隔的功能ID&gt; | /name:&lt;逗号分隔的功能名称&gt;}} [/variant:&lt;0-63&gt;]
+[/variantpayloadkind:&lt;none | resident | external&gt;] [/variantpayload:&lt;0-4294967295&gt;] [/experiment]
+[/priority:{{&lt;safeguard | service | dynamic | user | userpolicy | test&gt; | &lt;2-14&gt;}}]
+[/store:&lt;both | runtime | boot&gt;]
+
+方括号里的参数可以不填，默认值如下：
+Variant : 0
+VariantPayloadKind: None
+VariantPayload : 0
+Experiment : false
+Priority : User
+Store : Both
+
+功能可以通过它们的ID或名称指定，也可以混合使用。
+
+服务优先级覆盖由Windows的自动A/B功能分发机制管理。具有此优先级的实验类型覆盖可能会被删除而不通知。创建非实验性此优先级的覆盖可能会对自动A/B功能分发产生负面影响。不推荐使用服务优先级。
+
+为了让功能在重启后依然存在，需要写入 Boot 存储。更改此存储将在下次重启时生效。Runtime 存储可用于即时更改，但不是所有功能都支持，因此可能需要重启才会应用更改。最好两种存储都使用。
+
+示例：
+{0} /id:12345678
+{0} /name:TIFE,STTest /variant:1
+{0} /name:SmartClipboardUX /id:33000420 /experiment /priority:user /store:boot</value>
+  </data>
+  <data name="Help_SetSubs" xml:space="preserve">
+    <value>语法：
+{0} {{/id:&lt;逗号分隔的功能ID&gt; | /name:&lt;逗号分隔的功能名称&gt;}}
+/reportingkind:&lt;0-65535&gt; /reportingtarget:&lt;wnf状态ID&gt;{1}
+
+{2}
+
+功能可以同时使用ID和名称来指定，混合使用是允许的。
+
+示例：
+{0} /id:12345678 /reportingkind:4 /reportingtarget:0d83063ea3bdf875</value>
+  </data>
+  <data name="Help_SetSubs_Add" xml:space="preserve">
+    <value>创建一个功能使用订阅。当满足 Kind 和 Options 参数指定的条件时，目标 WNF 状态 ID 会接收使用信息。</value>
+  </data>
+  <data name="Help_SetSubs_Delete" xml:space="preserve">
+    <value>删除一个功能使用订阅</value>
+  </data>
+  <data name="ImmutablePropertiesInfo" xml:space="preserve">
+    <value>ImageDefault (0)、EKB (1)、ImageDefaultEditionOverride(3)、Security (9) 和 ImageOverride (15) 的优先级是不可变的，不能修改。</value>
+  </data>
+  <data name="ImportBreakdown" xml:space="preserve">
+    <value>文件包含 {0} 个运行时类型和 {1} 个启动类型适用的功能配置</value>
+  </data>
+  <data name="ImportProcessing" xml:space="preserve">
+    <value>正在将 {0} 个功能配置导入到 {1} 商店…</value>
+  </data>
+  <data name="IncompatibleBuild" xml:space="preserve">
+    <value>该程序运行需要 Windows 10 版本为 18963 或更高版本
+您当前的版本：{0}</value>
+  </data>
+  <data name="InvalidEnumSpec" xml:space="preserve">
+    <value>'{0}' 不是有效的 {1} 规格</value>
+  </data>
+  <data name="InvalidEnumSpecInScenario" xml:space="preserve">
+    <value>'{0}' 在这种情况下不是有效的 {1} 规格</value>
+  </data>
+  <data name="LKGQueryFailed" xml:space="preserve">
+    <value>查询“上次已知良好”回滚系统状态时发生错误 ({0})</value>
+  </data>
+  <data name="LKGStatusDisplay" xml:space="preserve">
+    <value>LKG 状态: {0}</value>
+  </data>
+  <data name="LKGUpdateFailed" xml:space="preserve">
+    <value>设置“最后已知良好”回滚系统状态时发生错误（{0}）
+已进行了更改，但其持久性无法保证（当前状态：{1}）</value>
+  </data>
+  <data name="NewAppUpdateDisplay" xml:space="preserve">
+    <value>发现版本：{0}（发布于 {1:d}）
+
+更新日志：
+{2}
+
+下载地址：{3}</value>
+  </data>
+  <data name="NewDictUpdateDisplay" xml:space="preserve">
+    <value>发现了更新的字典（版本 {0}）</value>
+  </data>
+  <data name="NoFeaturesSpecified" xml:space="preserve">
+    <value>没有指定任何功能</value>
+  </data>
+  <data name="NoFileNameSpecified" xml:space="preserve">
+    <value>没有指定文件名</value>
+  </data>
+  <data name="NoNewerVersionFound" xml:space="preserve">
+    <value>你正在使用最新版本</value>
+  </data>
+  <data name="NoReportingTargetSpecified" xml:space="preserve">
+    <value>没有指定报告目标</value>
+  </data>
+  <data name="NotifyUsageFailed" xml:space="preserve">
+    <value>在触发功能 ID {0} ({1}) 的使用通知时发生了错误</value>
+  </data>
+  <data name="NotifyUsageSuccess" xml:space="preserve">
+    <value>成功启用了功能ID {0} 的使用通知</value>
+  </data>
+  <data name="QueryFailed" xml:space="preserve">
+    <value>查询功能配置失败</value>
+  </data>
+  <data name="QuerySubsFailed" xml:space="preserve">
+    <value>查询功能使用订阅失败</value>
+  </data>
+  <data name="RebootRecommended" xml:space="preserve">
+    <value>建议重启以使所有更改生效</value>
+  </data>
+  <data name="ResetBootFailed" xml:space="preserve">
+    <value>在重置启动存储中的功能配置时发生错误（{0}），配置将在重启后恢复</value>
+  </data>
+  <data name="ResetRuntimeFailed" xml:space="preserve">
+    <value>在重置运行时存储中的功能配置时发生错误 ({0})</value>
+  </data>
+  <data name="ResetSuccess" xml:space="preserve">
+    <value>成功重置功能配置(s)</value>
+  </data>
+  <data name="SetBootFailed" xml:space="preserve">
+    <value>在启动存储 ({0}) 中设置功能配置时发生错误，重启后配置将会恢复</value>
+  </data>
+  <data name="SetRuntimeFailed" xml:space="preserve">
+    <value>在运行时存储中设置功能配置时出错 ({0})</value>
+  </data>
+  <data name="SetSubsBootFailed" xml:space="preserve">
+    <value>在 Boot 存储 ({1}) 中设置功能使用订阅时发生错误，重启后订阅将恢复</value>
+  </data>
+  <data name="SetSubsRuntimeFailed" xml:space="preserve">
+    <value>在运行时商店设置功能使用订阅时发生错误 ({0})</value>
+  </data>
+  <data name="SetSubsSuccess" xml:space="preserve">
+    <value>已成功设置功能使用订阅项(s)</value>
+  </data>
+  <data name="SetSuccess" xml:space="preserve">
+    <value>成功设置功能配置(s)</value>
+  </data>
+  <data name="SingleQueryFailed" xml:space="preserve">
+    <value>在 {1} 存储中未找到功能 ID {0} 的配置</value>
+  </data>
+  <data name="SubscriptionDisplay_ReportingKind" xml:space="preserve">
+    <value>ReportingKind   : {0}</value>
+  </data>
+  <data name="SubscriptionDisplay_ReportingOptions" xml:space="preserve">
+    <value>ReportingOptions: {0}</value>
+  </data>
+  <data name="SubscriptionDisplay_ReportingTarget" xml:space="preserve">
+    <value>ReportingTarget : {0:x16}</value>
+  </data>
+  <data name="UnrecognizedCommand" xml:space="preserve">
+    <value>Unrecognized command: {0}</value>
+  </data>
+  <data name="UnrecognizedParameter" xml:space="preserve">
+    <value>Unrecognized parameter: {0}
+</value>
+  </data>
+</root>
